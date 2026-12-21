@@ -57,7 +57,7 @@ function App() {
       <section className="profile-card">
         <header className="profile">
           <div className="logo-frame">
-            <img src="/Logo.svg" alt="ELITE SMP logotipi" className="logo" />
+            <img src="/logo.webp" width="480" height="480" alt="ELITE SMP logotipi" className="logo" />
           </div>
           <h1>ELITE SMP</h1>
           <p className="description">
@@ -85,12 +85,12 @@ function App() {
           {links.map(({ name, Icon, url, className }) => (
             <a
               key={name}
-              className="social-card"
+              className={`social-card ${className}`}
               href={url}
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span className={`social-icon ${className}`}><Icon /></span>
+              <span className="social-icon"><Icon /></span>
               <span className="social-name">{name}</span>
               <FaExternalLinkAlt className="external-icon" />
             </a>
